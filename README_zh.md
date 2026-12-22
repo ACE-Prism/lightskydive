@@ -19,7 +19,7 @@ LightSkyDive 是一个开源的轻量级实时桌面操作助手：模型看屏�
 
 ### 1. 输入任务文本快速执行演示
 
-<video controls src="https://github.com/user-attachments/assets/34237725-9ba4-446d-8139-8b8872db4792"></video>
+https://github.com/user-attachments/assets/34237725-9ba4-446d-8139-8b8872db4792
 
 **任务提示词：**
 
@@ -27,7 +27,7 @@ LightSkyDive 是一个开源的轻量级实时桌面操作助手：模型看屏�
 
 ### 2. 长程任务语音实时交互展示
 
-<video controls src="https://github.com/user-attachments/assets/79d98ba1-a9bc-43fb-9ce0-90fc6dfef452"></video>
+https://github.com/user-attachments/assets/79d98ba1-a9bc-43fb-9ce0-90fc6dfef452
 
 ## 安装
 
