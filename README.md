@@ -39,7 +39,7 @@ uv sync --frozen --all-extras
 
 ## Quick start
 
-### Hosted API (no GPU)
+### Hosted API
 
 [config/api.toml](config/api.toml) is an example for OpenAI-compatible endpoints. Keys are read from environment variables only:
 

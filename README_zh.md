@@ -39,7 +39,7 @@ uv sync --frozen --all-extras
 
 ## 快速开始
 
-### 接托管 API（不用 GPU）
+### 接托管 API
 
 [config/api.toml](config/api.toml) 是 OpenAI 兼容接口的示例。密钥只从环境变量读取：
 

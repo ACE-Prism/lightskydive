@@ -16,7 +16,7 @@ uv sync --frozen --all-extras
 
 `uv sync` installs the optional dependencies for your current OS (macOS panel, WebRTC, local speech).
 
-## 1. Hosted API (no GPU)
+## 1. Hosted API
 
 Any OpenAI-compatible endpoint that supports image input, streaming output, and tool calling will work: OpenAI, Gemini's OpenAI-compatible endpoint, DeepSeek, hosted Qwen, as well as local Ollama, LM Studio, or vLLM.
 

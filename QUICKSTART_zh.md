@@ -16,7 +16,7 @@ uv sync --frozen --all-extras
 
 `uv sync` 会按当前系统装好可选依赖（macOS 浮窗、WebRTC、本地语音）。
 
-## 1. 接托管 API（不用 GPU）
+## 1. 接托管 API
 
 任何支持图片输入、流式输出和工具调用的 OpenAI 兼容接口都可以：OpenAI、Gemini 的 OpenAI 兼容端点、DeepSeek、Qwen 的托管服务，以及本机的 Ollama、LM Studio、vLLM。
 
