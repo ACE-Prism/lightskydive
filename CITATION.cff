@@ -8,6 +8,8 @@ authors:
     given-names: Yichen
   - family-names: Zhang
     given-names: Tianrui
+  - family-names: Guo
+    given-names: Zilin
 repository-code: "https://github.com/ACE-Prism/lightskydive"
 license: MIT
 version: 0.1.0

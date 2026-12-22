@@ -139,7 +139,7 @@ If you use LightSkyDive in your work, please cite this repository:
 ```bibtex
 @misc{lightskydive,
   title = {LightSkyDive: A Lightweight Real-Time Desktop Agent},
-  author = {Xu, Chenting and Liu, Yichen and Zhang, Tianrui},
+  author = {Xu, Chenting and Liu, Yichen and Zhang, Tianrui and Guo, Zilin},
   year = {2026},
   howpublished = {\url{https://github.com/ACE-Prism/lightskydive}},
 }
