@@ -1,0 +1,10 @@
+backend = "cpu"
+endpoint = "http://127.0.0.1:18746/v1"
+voice_endpoint = "http://127.0.0.1:18747/voice"
+model = "qwen3.8-27b"
+mode = "off"
+prefill = false
+steps = 24
+multi = true
+output = 512
+context = 12000

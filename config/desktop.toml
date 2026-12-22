@@ -1,0 +1,14 @@
+endpoint = "http://127.0.0.1:8000/v1"
+model = "qwen3.8-27b"
+review_model = "qwen3.8-27b"
+mode = "full"
+context = 262144
+output = 8192
+steps = 200
+budget = 128
+retries = 3
+prefill = true
+notes = true
+multi = false
+baseline = false
+retention_days = 0

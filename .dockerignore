@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!uv.lock
+!.python-version
+!scripts/
+scripts/*
+!scripts/voice_env.sh
+!scripts/voice.Dockerfile
+!src/
+src/**/__pycache__/
+src/**/*.pyc

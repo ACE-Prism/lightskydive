@@ -1,0 +1,36 @@
+# 托管 API 配置示例：任何 OpenAI 兼容、支持图片输入、流式输出和工具调用的对话接口。
+# 把 endpoint 和 model 换成你的服务。密钥只从环境变量 OSD_API_KEY 读取，不写进配置文件：
+#   export OSD_API_KEY=sk-...
+#   scripts/server.sh config/api.toml --port 8789
+# 不需要密钥的本机 OpenAI 兼容服务（Ollama、LM Studio 等）把 api_key_env 设为 ""。
+backend = "api"
+endpoint = "https://api.openai.com/v1"
+model = "gpt-6.3-astra"
+prefill = false
+mode = "low"
+context = 131072
+output = 4096
+steps = 100
+multi = true
+elements = true
+# 较新的 OpenAI 模型只认 max_completion_tokens，且不接受 temperature。
+api_max_tokens_field = "max_completion_tokens"
+api_temperature = false
+
+# 各服务对请求字段的支持不同，遇到 400 报错时按提示调整：
+#   api_reasoning_effort = false            # 服务不认 reasoning_effort 时不发
+#   api_tool_choice = "auto"                # 服务不支持 tool_choice = "required" 时
+#   api_max_tokens_field = "max_tokens"     # 大多数 OpenAI 兼容服务用这个
+#   api_stream_usage = false                # 服务不认 stream_options 时不发
+#   api_temperature = true                  # 服务接受 temperature = 0 时
+#
+# 截图会发给这个服务。浮窗操作的是真实桌面，所以需要显式允许：
+api_desktop = true
+#
+# Gemini 的 OpenAI 兼容接口也可以这样接：
+#   endpoint = "https://generativelanguage.googleapis.com/v1beta/openai/"
+#   model = "gemini-2.5-pro"
+#
+# 实时语音输入（见 QUICKSTART.md）：密钥分别从 OSD_GOOGLE_API_KEY / OSD_OPENAI_API_KEY 读取。
+#   live_voice = "google"    # Gemini Live 流式转写
+#   live_voice = "openai"    # OpenAI Realtime 转写

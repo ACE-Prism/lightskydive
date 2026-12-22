@@ -1,0 +1,39 @@
+[project]
+name = "lightskydive"
+version = "0.1.0"
+description = "开源实时桌面操作助手：模型看屏幕、点击和输入，可随时打断改口"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "aiohttp>=3.12,<4",
+    "numpy>=2,<3",
+    "pillow>=11.3",
+    "pydantic>=2.11,<3",
+]
+
+[project.optional-dependencies]
+mac = [
+    "pyobjc-framework-ScreenCaptureKit>=11; sys_platform=='darwin'",
+    "pyobjc-framework-Quartz>=11; sys_platform=='darwin'",
+    "pyobjc-framework-Carbon>=11; sys_platform=='darwin'",
+    "pyobjc-framework-AVFoundation>=11; sys_platform=='darwin'",
+    "pyobjc-framework-ApplicationServices>=11; sys_platform=='darwin'",
+]
+rtc = ["aiortc>=1.13,<2"]
+voice = ["sherpa-onnx>=1.12", "sounddevice>=0.5"]
+
+[dependency-groups]
+dev = ["ruff>=0.12"]
+
+[project.scripts]
+lightskydive = "lightskydive.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "ASYNC", "UP"]

@@ -1,0 +1,16 @@
+backend = "vllm"
+endpoint = "http://127.0.0.1:8000/v1"
+model = "qwen3.8-27b"
+review_model = "qwen3.8-27b"
+# 思考保留 low：比 xhigh 更快，成功率不低。
+mode = "low"
+context = 32768
+output = 2048
+# 空档预填让下一步的请求能接着用缓存，关掉以后每步要多算上千个 token。
+prefill = true
+steps = 0
+multi = true
+interactive = true
+model_idle_seconds = 30.0
+# 控件表让模型按控件名下手，任务步数少约 15%。
+elements = true

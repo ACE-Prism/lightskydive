@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use LightSkyDive in your work, please cite this repository."
+title: "LightSkyDive: A Lightweight Real-Time Desktop Agent"
+authors:
+  - family-names: Xu
+    given-names: Chenting
+  - family-names: Liu
+    given-names: Yichen
+  - family-names: Zhang
+    given-names: Tianrui
+repository-code: "https://github.com/ACE-Prism/lightskydive"
+license: MIT
+version: 0.1.0

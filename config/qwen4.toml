@@ -1,0 +1,21 @@
+# Qwen4-35B-A3B：4 张 H200，官方 FP8 权重，vLLM 0.36，TP4 纯张量并行，MTP 3，CUDA 图捕获到 8192。
+# 启动命令见 QUICKSTART.md 第 2.1 节。先让本机 127.0.0.1:8000 经 SSH 转发到服务器的 vLLM，再启动：
+#   scripts/link.sh start gpu
+#   scripts/server.sh config/qwen4.toml --port 8789
+backend = "vllm"
+endpoint = "http://127.0.0.1:8000/v1"
+model = "qwen4-35b-a3b"
+review_model = "qwen4-35b-a3b"
+# 思考保留 low：真实任务上比默认配置快 45%，成功 13/15 对 9/15；xhigh 更慢且不更准。
+mode = "low"
+context = 32768
+output = 2048
+prefill = true
+steps = 0
+multi = true
+elements = true
+interactive = true
+model_idle_seconds = 30.0
+# 实时语音输入：Gemini Live 流式转写，密钥从环境变量 OSD_GOOGLE_API_KEY 读。
+# 不用语音时删掉这一行；换 OpenAI Realtime 写 live_voice = "openai"。
+live_voice = "google"
