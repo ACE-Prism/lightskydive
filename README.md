@@ -19,8 +19,7 @@ For full instructions see [QUICKSTART.md](QUICKSTART.md) ([中文](QUICKSTART_zh
 
 ### 1. Quick execution from a text prompt
 
-<!-- Upload demo01.mp4 through the GitHub web editor and replace VIDEO_1_URL with the resulting user-attachments URL. -->
-<video controls src="VIDEO_1_URL"></video>
+<video controls src="https://github.com/user-attachments/assets/34237725-9ba4-446d-8139-8b8872db4792"></video>
 
 **Task prompt:**
 
@@ -28,8 +27,7 @@ For full instructions see [QUICKSTART.md](QUICKSTART.md) ([中文](QUICKSTART_zh
 
 ### 2. Long-horizon task with real-time voice interaction
 
-<!-- Upload demo02.mp4 through the GitHub web editor and replace VIDEO_2_URL with the resulting user-attachments URL. -->
-<video controls src="VIDEO_2_URL"></video>
+<video controls src="https://github.com/user-attachments/assets/b738f613-a583-4271-a714-4fe818b5d1ed"></video>
 
 ## Installation
 
