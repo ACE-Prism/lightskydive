@@ -19,7 +19,7 @@ For full instructions see [QUICKSTART.md](QUICKSTART.md) ([中文](QUICKSTART_zh
 
 ### 1. Quick execution from a text prompt
 
-<video controls src="https://github.com/user-attachments/assets/34237725-9ba4-446d-8139-8b8872db4792"></video>
+<video src="https://github.com/user-attachments/assets/34237725-9ba4-446d-8139-8b8872db4792">Your browser does not support the video tag.</video>
 
 **Task prompt:**
 
@@ -27,7 +27,7 @@ For full instructions see [QUICKSTART.md](QUICKSTART.md) ([中文](QUICKSTART_zh
 
 ### 2. Long-horizon task with real-time voice interaction
 
-<video controls src="https://github.com/user-attachments/assets/79d98ba1-a9bc-43fb-9ce0-90fc6dfef452"></video>
+<video src="https://github.com/user-attachments/assets/79d98ba1-a9bc-43fb-9ce0-90fc6dfef452">Your browser does not support the video tag.</video>
 
 ## Installation
 
