@@ -27,7 +27,7 @@ For full instructions see [QUICKSTART.md](QUICKSTART.md) ([中文](QUICKSTART_zh
 
 ### 2. Long-horizon task with real-time voice interaction
 
-<video controls src="https://github.com/user-attachments/assets/b738f613-a583-4271-a714-4fe818b5d1ed"></video>
+<video controls src="https://github.com/user-attachments/assets/79d98ba1-a9bc-43fb-9ce0-90fc6dfef452"></video>
 
 ## Installation
 
